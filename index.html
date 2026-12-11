@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <title>NEON SPACE PARKOUR</title>
+    <meta name="claude:search"
+        content="3D browser parkour game in space. Third-person obby with 100 procedurally generated neon levels, moving platforms, lasers, spinning beams, checkpoints, crystals, shop and saved progress. Similar to Roblox obby.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="hud" class="hide"><span>LEVEL <b id="hL"></b></span><span>◆ <b id="hG"></b></span><span
+            id="hT"></span><span>FALLS <b id="hF"></b></span><span id="hC">CHECKPOINT</span>
+        <div class="bar"><i id="hP"></i></div>
+    </div>
+    <div id="tip" class="hide">WASD — движение · SPACE — прыжок · SHIFT — бег · мышь (клик/перетаскивание) или Q/E —
+        камера · R — к чекпоинту · ESC — пауза</div>
+    <div id="bn"></div>
+    <div id="tc" class="hide"><div id="jz"></div><div id="cz"></div><i id="jr"></i><i id="jk"></i><button id="bj">JUMP</button><button id="bs">RUN</button><button id="bp">❚❚</button></div>
+    <div class="scr" id="main">
+        <h1>NEON SPACE PARKOUR</h1>
+        <div id="wn" style="margin-bottom:14px;opacity:.7"></div>
+        <button data-go="" id="play">PLAY</button><button data-go="lv">LEVEL SELECT</button><button
+            data-go="set">SETTINGS</button><button data-go="shop">SHOP</button><button
+            data-go="stat">STATISTICS</button>
+    </div>
+    <div class="scr hide" id="lv">
+        <h2>LEVEL SELECT</h2>
+        <div class="grid" id="lg"></div><button data-go="main">BACK</button>
+    </div>
+    <div class="scr hide" id="shop">
+        <h2>SHOP · ◆ <span id="sg"></span></h2>
+        <div id="sl"></div><button data-go="main">BACK</button>
+    </div>
+    <div class="scr hide" id="stat">
+        <h2>STATISTICS</h2>
+        <div id="st"></div><button data-go="main">BACK</button>
+    </div>
+    <div class="scr hide" id="set">
+        <h2>SETTINGS</h2>
+        <div class="row">Volume<input id="sv" type="range" min="0" max="1" step=".05"></div>
+        <div class="row">Sound<button id="sm"></button></div>
+        <div class="row">Music<button id="smu"></button></div>
+        <div class="row">Graphics<button id="sq"></button></div>
+        <div class="row">Progress<button id="sr" class="p">RESET</button></div>
+        <button id="sb">BACK</button>
+    </div>
+    <div class="scr hide" id="pause">
+        <h2>PAUSE</h2><button id="bc">CONTINUE</button><button id="br">RESTART</button><button
+            data-go="set">SETTINGS</button><button id="bm">MAIN MENU</button>
+    </div>
+    <div class="scr hide" id="win">
+        <h1 id="wt">LEVEL COMPLETE</h1>
+        <div id="wi"></div><button id="wnx">NEXT LEVEL</button><button id="wr">REPLAY</button><button id="wm">MAIN
+            MENU</button>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/game.js"></script>
+</body>
+
+</html>
